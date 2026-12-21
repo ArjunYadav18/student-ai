@@ -1,0 +1,54 @@
+{
+  "trace_id": "7acac394fb84",
+  "timestamp": "2026-12-21T14:23:55Z",
+  "student_id": null,
+  "as_of_date": "2026-12-21",
+  "question_category": "policy_fact",
+  "sources_retrieved": [
+    {
+      "doc_id": "DTU-BTECH-ORD-2025",
+      "section": "Annexure - III",
+      "page": 30,
+      "score": 0.7889
+    },
+    {
+      "doc_id": "DTU-BTECH-ORD-2025",
+      "section": "Annexure-I",
+      "page": 27,
+      "score": 0.7192
+    },
+    {
+      "doc_id": "DTU-BTECH-ORD-2025",
+      "section": "Table 3: Minimum and Maximum Permissible Credit",
+      "page": 20,
+      "score": 0.7257
+    },
+    {
+      "doc_id": "DTU-BTECH-ORD-2025",
+      "section": "Annexure 1A",
+      "page": 38,
+      "score": 0.6767
+    },
+    {
+      "doc_id": "DTU-BTECH-ORD-2025",
+      "section": "Annexure 1A",
+      "page": 40,
+      "score": 0.6677
+    },
+    {
+      "doc_id": "DTU-BTECH-ORD-2025",
+      "section": "Table 4: Structure for Grading of Academic Performance",
+      "page": 23,
+      "score": 0.6673
+    }
+  ],
+  "precedence_decision": "Single unambiguous authoritative source applied (step 1)",
+  "tools_invoked": [],
+  "applied_rules": [],
+  "conflicts_detected": [],
+  "answer_type": "retrieved_fact",
+  "model": "llama3.1:8b",
+  "llm_calls": 2,
+  "tokens": 1409,
+  "latency_ms": 26706
+}

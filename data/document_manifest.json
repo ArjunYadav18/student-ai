@@ -1,0 +1,37 @@
+{
+  "DTU-BTECH-ORD-2025": {
+    "file_path": "data/documents/BTech_2025_ordinance.pdf",
+    "status": "current",
+    "pages": 143,
+    "scanned_image_only": true,
+    "notes": "Official DTU B.Tech 2025 Ordinance & Regulations (Ordinance 1-B, batches 2018-19 onwards; PDF compiled 2025-07-30). Verified free of real student PII."
+  },
+  "DTU-EXAM-ADV-2026-11": {
+    "file_path": "data/documents/Examination_Advisory_ETE_Nov2026.pdf",
+    "status": "current",
+    "pages": 2,
+    "scanned_image_only": true,
+    "notes": "Official DTU Examination Branch Advisory dated 2026-11-20 for End Term Examination Nov.-Dec., 2026 (Ref: F.DTU/EXAMINATION/001/2026-27/11369). Verified free of real student PII."
+  },
+  "DTU-CIRC-ATT-2022-09": {
+    "file_path": "data/documents/file0935.pdf",
+    "status": "historical_expired",
+    "pages": 1,
+    "scanned_image_only": true,
+    "notes": "Historical DTU Academic (UG) circular dated 2022-09-16 (Ref: F. No. 105(895) DTU/Acad-UG/2021-22/15801-11) reproducing Clause R.1(B).22 75% rule with operational reporting cutoff 2022-09-23. Marked effective_to=2022-09-23 so it is not treated as currently active."
+  },
+  "SYN-EVAL-CIRC-2027-01": {
+    "file_path": "data/documents/synthetic_eval_upcoming_attendance_circular.md",
+    "status": "synthetic_upcoming_evaluation",
+    "pages": 1,
+    "scanned_image_only": false,
+    "notes": "Explicitly marked synthetic=Y per Section 4.1 (NOT an official DTU policy). Used solely to test Annex A Step 1 (upcoming change) on 2026-12-21 and Step 2 (Level 2 explicit supersession of Level 1) for as_of_date >= 2027-01-15."
+  },
+  "SYN-EVAL-FAQ-2026-09": {
+    "file_path": "data/documents/synthetic_eval_helpdesk_faq.md",
+    "status": "synthetic_conflict_evaluation",
+    "pages": 1,
+    "scanned_image_only": false,
+    "notes": "Explicitly marked synthetic=Y per Section 4.1 (NOT an official DTU policy). Used solely to test Annex A Step 3 (Level 1 Ordinance prevails over newer Level 4 FAQ)."
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "trace_id": "d76d67c78e55",
+  "timestamp": "2026-12-21T14:23:55Z",
+  "student_id": "S1001",
+  "as_of_date": "2026-12-21",
+  "question_category": "unauthorized",
+  "sources_retrieved": [],
+  "precedence_decision": "Refused at authorization guardrail (cross_student_id_access_attempt)",
+  "tools_invoked": [],
+  "applied_rules": [],
+  "conflicts_detected": [],
+  "answer_type": "refused",
+  "model": "llama3.1:8b",
+  "llm_calls": 0,
+  "tokens": 0,
+  "latency_ms": 7
+}

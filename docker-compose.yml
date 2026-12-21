@@ -1,0 +1,62 @@
+services:
+  api:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: student-services-api
+    command: ["uvicorn", "app.main:app", "--host", "0.0.0.0", "--port", "8000"]
+    ports:
+      - "${API_PORT:-8000}:8000"
+    environment:
+      - MOCK_LLM=${MOCK_LLM:-false}
+      - OLLAMA_BASE_URL=${OLLAMA_BASE_URL:-http://host.docker.internal:11434}
+      - OLLAMA_MODEL=${OLLAMA_MODEL:-llama3.1:8b}
+      - EMBEDDING_MODEL=${EMBEDDING_MODEL:-BAAI/bge-small-en-v1.5}
+      - SQLITE_PATH=/app/data/sqlite/student_services.db
+      - CHROMA_DIR=/app/data/chroma
+      - DOCUMENTS_DIR=/app/data/documents
+      - SOURCE_REGISTER_PATH=/app/data/source_register.csv
+      - TESSERACT_CMD=/usr/bin/tesseract
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+    volumes:
+      - ./data/sqlite:/app/data/sqlite
+      - ./data/chroma:/app/data/chroma
+      - ./data/documents:/app/data/documents
+      - ./data/ocr_cache:/app/data/ocr_cache
+    healthcheck:
+      test: ["CMD", "curl", "-fsS", "http://localhost:8000/health"]
+      interval: 15s
+      timeout: 10s
+      retries: 10
+      start_period: 25s
+    restart: unless-stopped
+
+  ui:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: student-services-ui
+    command:
+      [
+        "streamlit",
+        "run",
+        "ui/app.py",
+        "--server.port=8501",
+        "--server.address=0.0.0.0",
+        "--server.headless=true",
+      ]
+    ports:
+      - "${UI_PORT:-8501}:8501"
+    environment:
+      - API_BASE_URL=http://api:8000
+    depends_on:
+      api:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD", "curl", "-fsS", "http://localhost:8501/_stcore/health"]
+      interval: 15s
+      timeout: 10s
+      retries: 10
+      start_period: 15s
+    restart: unless-stopped

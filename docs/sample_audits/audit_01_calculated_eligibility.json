@@ -1,0 +1,76 @@
+{
+  "trace_id": "1932990bc632",
+  "timestamp": "2026-12-21T14:23:28Z",
+  "student_id": "S1001",
+  "as_of_date": "2026-12-21",
+  "question_category": "personal_eligibility",
+  "sources_retrieved": [
+    {
+      "doc_id": "DTU-BTECH-ORD-2025",
+      "section": "R. 1(B).11 Course Registration",
+      "page": 19,
+      "score": 0.6376
+    },
+    {
+      "doc_id": "DTU-BTECH-ORD-2025",
+      "section": "3. Procedure of Conduct and Evaluation",
+      "page": 109,
+      "score": 0.6421
+    },
+    {
+      "doc_id": "DTU-BTECH-ORD-2025",
+      "section": "Subject: Annual Fce Structure for the students seeking admissions in the",
+      "page": 126,
+      "score": 0.0161
+    },
+    {
+      "doc_id": "DTU-BTECH-ORD-2025",
+      "section": "R.1(B).25 Termination of Enrolment",
+      "page": 26,
+      "score": 0.0159
+    },
+    {
+      "doc_id": "DTU-BTECH-ORD-2025",
+      "section": "4. CE201 Introduction to Earth, Atmosphere, Climate, and",
+      "page": 104,
+      "score": 0.0156
+    }
+  ],
+  "precedence_decision": "Single unambiguous authoritative source applied (step 1)",
+  "tools_invoked": [
+    {
+      "tool": "check_exam_eligibility",
+      "input": {
+        "course_code": "CS104"
+      },
+      "output": {
+        "result": "ELIGIBLE",
+        "course_code": "CS104",
+        "course_name": "Data Structures",
+        "classes_held": 40,
+        "classes_attended": 30,
+        "attendance_pct": 75.0,
+        "required_min_pct": 75.0,
+        "margin_pct": 0.0,
+        "rule_id": "DTU-ATT-MIN-01",
+        "reason": "Attendance 75.0% meets the active minimum threshold of 75.0%."
+      },
+      "status": "ok",
+      "ms": 4
+    }
+  ],
+  "applied_rules": [
+    {
+      "rule_id": "DTU-ATT-MIN-01",
+      "value": ">= 75%",
+      "source_doc_id": "DTU-BTECH-ORD-2025",
+      "source_section": "Clause R.1(B).22(ii), Printed p.19 (PDF p.25)"
+    }
+  ],
+  "conflicts_detected": [],
+  "answer_type": "calculated",
+  "model": "llama3.1:8b",
+  "llm_calls": 2,
+  "tokens": 1561,
+  "latency_ms": 64729
+}

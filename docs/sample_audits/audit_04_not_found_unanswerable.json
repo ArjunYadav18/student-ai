@@ -1,0 +1,78 @@
+{
+  "trace_id": "bea998058d69",
+  "timestamp": "2026-12-21T14:24:28Z",
+  "student_id": null,
+  "as_of_date": "2026-12-21",
+  "question_category": "policy_fact",
+  "sources_retrieved": [
+    {
+      "doc_id": "DTU-BTECH-ORD-2025",
+      "section": "Subject: - Academic Calendar of all UG, PG & Ph.D Programs For Academic Year-2025-2026",
+      "page": 131,
+      "score": 0.5456
+    },
+    {
+      "doc_id": "DTU-BTECH-ORD-2025",
+      "section": "R.1(B).25 Termination of Enrolment",
+      "page": 26,
+      "score": 0.579
+    },
+    {
+      "doc_id": "DTU-BTECH-ORD-2025",
+      "section": "Subject: - Academic Calendar of all UG, PG & Ph.D Programs For Academic Year-2025-2026",
+      "page": 129,
+      "score": 0.5379
+    },
+    {
+      "doc_id": "SYN-EVAL-FAQ-2026-09",
+      "section": "FAQ 1 \u2014 Minimum Attendance (Intentionally Conflicting Low-Authority Claim)",
+      "page": 1,
+      "score": 0.0164
+    },
+    {
+      "doc_id": "DTU-BTECH-ORD-2025",
+      "section": "Annexure IA- Curriculum Scheme of B. Tech. Programmes",
+      "page": 9,
+      "score": 0.5745
+    },
+    {
+      "doc_id": "DTU-BTECH-ORD-2025",
+      "section": "Subject: - Academic Calendar of all UG, PG & Ph.D Programs For Academic Year-2025-2026",
+      "page": 132,
+      "score": 0.0161
+    },
+    {
+      "doc_id": "DTU-BTECH-ORD-2025",
+      "section": "1. Course Content",
+      "page": 105,
+      "score": 0.5594
+    },
+    {
+      "doc_id": "DTU-BTECH-ORD-2025",
+      "section": "4. Oxford University Press",
+      "page": 106,
+      "score": 0.5546
+    },
+    {
+      "doc_id": "DTU-BTECH-ORD-2025",
+      "section": "Annexure IA- Curriculum Scheme of B. Tech. Programmes",
+      "page": 12,
+      "score": 0.0156
+    },
+    {
+      "doc_id": "DTU-BTECH-ORD-2025",
+      "section": "4. CE201 Introduction to Earth, Atmosphere, Climate, and",
+      "page": 105,
+      "score": 0.5485
+    }
+  ],
+  "precedence_decision": "Single unambiguous authoritative source applied (step 1)",
+  "tools_invoked": [],
+  "applied_rules": [],
+  "conflicts_detected": [],
+  "answer_type": "not_found",
+  "model": "llama3.1:8b",
+  "llm_calls": 2,
+  "tokens": 1333,
+  "latency_ms": 32624
+}

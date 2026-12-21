@@ -1,0 +1,33 @@
+student_id,full_name,programme,batch_year,current_semester,cgpa,active_backlogs
+S1001,Aarav Kumar,B.Tech CSE,2023,6,8.1,0
+S1002,Aisha Ali,B.Tech CSE,2023,6,7.6,0
+S1003,Kabir Singh,B.Tech CSE,2023,6,6.8,1
+S1004,Nalini Rao,B.Tech CSE,2023,6,6.2,1
+S1005,Rohan Desai,B.Tech CSE,2023,6,7.0,0
+S1006,Sofia Khan,B.Tech CSE,2023,6,5.95,2
+S1007,Vivek Jain,B.Tech CSE,2023,6,5.6,3
+S1008,Zara Ali,B.Tech CSE,2023,6,7.45,1
+S1009,Ayan Bose,B.Tech CSE,2024,4,7.5,1
+S1010,Ishaan Mehta,B.Tech CSE,2024,4,8.0,0
+S1011,Kushal Agarwal,B.Tech CSE,2024,4,6.3,0
+S1012,Neha Rastogi,B.Tech CSE,2024,4,7.5,0
+S1013,Rishabh Kumar,B.Tech CSE,2024,4,8.2,0
+S1014,Shreya Jain,B.Tech CSE,2024,4,9.2,0
+S1015,Tanya Gupta,B.Tech CSE,2024,4,8.5,0
+S1016,Utkarsh Singh,B.Tech CSE,2024,4,7.8,0
+S1017,Pranav Verma,B.Tech CSE (DSA),2023,6,8.25,0
+S1018,Nikhil Kapoor,B.Tech CSE (DSA),2023,6,7.5,0
+S1019,Rohan Jain,B.Tech CSE (DSA),2023,6,8.75,0
+S1020,Aryan Gupta,B.Tech CSE (DSA),2023,6,7.0,0
+S1021,Soham Mishra,B.Tech CSE (DSA),2023,6,8.1,0
+S1022,Devansh Agarwal,B.Tech CSE (DSA),2023,6,7.8,0
+S1023,Vivaan Bajaj,B.Tech CSE (DSA),2023,6,6.35,2
+S1024,Yash Jain,B.Tech CSE (DSA),2023,6,8.4,0
+S1025,Aarush Goel,B.Tech CSE (DSA),2024,4,7.2,0
+S1026,Kushal Seth,B.Tech CSE (DSA),2024,4,7.85,0
+S1027,Siddharth Kumar,B.Tech CSE (DSA),2024,4,8.6,0
+S1028,Rohan Bajaj,B.Tech CSE (DSA),2024,4,7.5,0
+S1029,Aryan Agarwal,B.Tech CSE (DSA),2024,4,8.3,0
+S1030,Soham Jain,B.Tech CSE (DSA),2024,4,7.9,0
+S1031,Devansh Goel,B.Tech CSE (DSA),2024,4,8.5,0
+S1032,Vivaan Seth,B.Tech CSE (DSA),2024,4,7.65,0

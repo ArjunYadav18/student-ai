@@ -1,0 +1,13 @@
+.git/
+.pytest_cache/
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+data/chroma/
+data/ocr_cache/
+data/sqlite/*.db-journal
+data/sqlite/*.db-wal
+data/sqlite/*.db-shm
+AI Use Case.docx

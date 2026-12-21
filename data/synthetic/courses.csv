@@ -1,0 +1,11 @@
+course_code,course_name,programme,semester,credits
+CS104,Data Structures,B.Tech CSE,2,4
+CS201,Digital Logic Design,B.Tech CSE,3,4
+CS203,Object Oriented Programming Concepts,B.Tech CSE,3,4
+CS205,Design and Analysis of Algorithms,B.Tech CSE,3,4
+CS207,Operating Systems Design,B.Tech CSE,3,4
+CS210,Database Management Systems,B.Tech CSE,4,4
+DA201,Linear Algebra,B.Tech CSE (DSA),3,4
+DA203,Foundation to Data Science and Analytics,B.Tech CSE (DSA),3,4
+DA204,Big Data Analytics,B.Tech CSE (DSA),4,4
+DA207,Foundations in Machine Learning,B.Tech CSE (DSA),3,4

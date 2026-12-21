@@ -1,0 +1,49 @@
+{
+  "status": "PASS",
+  "violation_count": 0,
+  "violations": [],
+  "warnings": [],
+  "summary": {
+    "students_count": 32,
+    "programmes": [
+      "B.Tech CSE",
+      "B.Tech CSE (DSA)"
+    ],
+    "batches": [
+      2023,
+      2024
+    ],
+    "courses_count": 10,
+    "attendance_rows": 35,
+    "results_rows": 36,
+    "rule_registry_rows": 19
+  },
+  "edge_cases": {
+    "attendance_exact_threshold": [
+      "S1001:CS104",
+      "S1017:DA201"
+    ],
+    "attendance_one_class_below": [
+      "S1002:CS104"
+    ],
+    "failed_just_below_pass_mark": [
+      "S1003:CS104",
+      "S1008:CS104"
+    ],
+    "absent_result": [
+      "S1009:CS104"
+    ],
+    "detained_student": [
+      "S1004:CS104"
+    ],
+    "multiple_backlogs": [
+      "S1006",
+      "S1007",
+      "S1023"
+    ],
+    "cgpa_exact_placement_cutoff": [
+      "S1005",
+      "S1020"
+    ]
+  }
+}

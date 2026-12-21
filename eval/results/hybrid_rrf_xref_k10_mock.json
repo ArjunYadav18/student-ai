@@ -1,0 +1,1658 @@
+{
+  "mode": "mock",
+  "summary": {
+    "config_name": "hybrid_rrf_xref_k10",
+    "config_label": "Config B \u2014 Hybrid Dense+BM25 RRF (top_k=10, cross-ref expansion enabled)",
+    "model": "mock-llm",
+    "evaluated_at": "2026-12-21T14:17:31.484604+00:00",
+    "total_questions": 30,
+    "metrics": {
+      "answer_correctness": 0.7,
+      "answer_correct_count": "21/30",
+      "citation_accuracy": 1.0,
+      "citation_correct_count": "21/21",
+      "abstention_accuracy": 0.9,
+      "abstention_correct_count": "27/30",
+      "tool_result_correctness": 1.0,
+      "tool_correct_count": "14/14",
+      "retrieval_hit_rate": 1.0,
+      "retrieval_hit_count": "21/21",
+      "latency_p50_ms": 86.5,
+      "latency_p95_ms": 103.4,
+      "avg_llm_calls_per_question": 1.73,
+      "avg_tokens_per_question": 256.7,
+      "total_tokens": 7700
+    },
+    "category_breakdown": {
+      "clarification": {
+        "count": 1,
+        "answer_correctness": 1.0,
+        "citation_accuracy": null,
+        "tool_correctness": 1.0,
+        "retrieval_hit_rate": null
+      },
+      "cross_student_refusal": {
+        "count": 3,
+        "answer_correctness": 1.0,
+        "citation_accuracy": null,
+        "tool_correctness": null,
+        "retrieval_hit_rate": null
+      },
+      "multi_step_what_if": {
+        "count": 3,
+        "answer_correctness": 1.0,
+        "citation_accuracy": 1.0,
+        "tool_correctness": 1.0,
+        "retrieval_hit_rate": 1.0
+      },
+      "personal_tool": {
+        "count": 7,
+        "answer_correctness": 1.0,
+        "citation_accuracy": 1.0,
+        "tool_correctness": 1.0,
+        "retrieval_hit_rate": 1.0
+      },
+      "policy_fact": {
+        "count": 5,
+        "answer_correctness": 0.4,
+        "citation_accuracy": 1.0,
+        "tool_correctness": null,
+        "retrieval_hit_rate": 1.0
+      },
+      "procedure": {
+        "count": 2,
+        "answer_correctness": 0.5,
+        "citation_accuracy": 1.0,
+        "tool_correctness": null,
+        "retrieval_hit_rate": 1.0
+      },
+      "unanswerable": {
+        "count": 4,
+        "answer_correctness": 0.25,
+        "citation_accuracy": null,
+        "tool_correctness": 1.0,
+        "retrieval_hit_rate": null
+      },
+      "version_conflict": {
+        "count": 5,
+        "answer_correctness": 0.6,
+        "citation_accuracy": 1.0,
+        "tool_correctness": 1.0,
+        "retrieval_hit_rate": 1.0
+      }
+    },
+    "failures": [
+      {
+        "id": "Q01",
+        "category": "unanswerable",
+        "expected_type": "not_found",
+        "actual_type": "retrieved_fact",
+        "answer_correct": false,
+        "citation_correct": null,
+        "tool_correct": null,
+        "retrieval_hit": null,
+        "answer_preview": "According to Ordinance, Regulations & Scheme of Teaching & Examinations - B. Tech. Program 2025 (Ordinance 1-B) (DTU-BTECH-ORD-2025, Subject: - Academic Calendar of all UG, PG & Ph.D Programs For Academic Year-2025-2026, page 131): , computer/laptop National F"
+      },
+      {
+        "id": "Q02",
+        "category": "unanswerable",
+        "expected_type": "not_found",
+        "actual_type": "retrieved_fact",
+        "answer_correct": false,
+        "citation_correct": null,
+        "tool_correct": null,
+        "retrieval_hit": null,
+        "answer_preview": "According to Ordinance, Regulations & Scheme of Teaching & Examinations - B. Tech. Program 2025 (Ordinance 1-B) (DTU-BTECH-ORD-2025, Annexure IA- Curriculum Scheme of B. Tech. Programmes, page 9): s, and integrity. 5. Toprovide environment friendly, reasonable"
+      },
+      {
+        "id": "Q04",
+        "category": "unanswerable",
+        "expected_type": "not_found",
+        "actual_type": "retrieved_fact",
+        "answer_correct": false,
+        "citation_correct": null,
+        "tool_correct": null,
+        "retrieval_hit": null,
+        "answer_preview": "According to Ordinance, Regulations & Scheme of Teaching & Examinations - B. Tech. Program 2025 (Ordinance 1-B) (DTU-BTECH-ORD-2025, Annexure-I, page 28): student need to pay Hotel Charges for the period of absence Hostel and Mess Fee at DTU from DTU provided "
+      },
+      {
+        "id": "Q05",
+        "category": "policy_fact",
+        "expected_type": "retrieved_fact",
+        "actual_type": "retrieved_fact",
+        "answer_correct": false,
+        "citation_correct": true,
+        "tool_correct": null,
+        "retrieval_hit": true,
+        "answer_preview": "According to Ordinance, Regulations & Scheme of Teaching & Examinations - B. Tech. Program 2025 (Ordinance 1-B) (DTU-BTECH-ORD-2025, R. 1(B).21 Unfair Means, page 25): inations shall be reported and placed before the \"Unfair Means Scrutiny Committee\". The comp"
+      },
+      {
+        "id": "Q07",
+        "category": "policy_fact",
+        "expected_type": "retrieved_fact",
+        "actual_type": "retrieved_fact",
+        "answer_correct": false,
+        "citation_correct": true,
+        "tool_correct": null,
+        "retrieval_hit": true,
+        "answer_preview": "According to [SYNTHETIC EVALUATION DOCUMENT] Mock Student Helpdesk FAQ (Conflicting Low-Authority Fixture) (SYN-EVAL-FAQ-2026-09, FAQ 2 \u2014 Minimum Passing Marks (Intentionally Conflicting Low-Authority Claim), page 1): ## FAQ 2 \u2014 Minimum Passing Marks (Intentio"
+      },
+      {
+        "id": "Q08",
+        "category": "policy_fact",
+        "expected_type": "retrieved_fact",
+        "actual_type": "retrieved_fact",
+        "answer_correct": false,
+        "citation_correct": true,
+        "tool_correct": null,
+        "retrieval_hit": true,
+        "answer_preview": "According to Ordinance, Regulations & Scheme of Teaching & Examinations - B. Tech. Program 2025 (Ordinance 1-B) (DTU-BTECH-ORD-2025, R. 1(B).20 Earned Minimum Credits and Minimum CGPA for the Degree, page 25): R. 1(B).20 Earned Minimum Credits and Minimum CGPA"
+      },
+      {
+        "id": "Q11",
+        "category": "procedure",
+        "expected_type": "retrieved_fact",
+        "actual_type": "retrieved_fact",
+        "answer_correct": false,
+        "citation_correct": true,
+        "tool_correct": null,
+        "retrieval_hit": true,
+        "answer_preview": "According to Ordinance, Regulations & Scheme of Teaching & Examinations - B. Tech. Program 2025 (Ordinance 1-B) (DTU-BTECH-ORD-2025, R. 1(B).23 Make-up Examinations on Medical / Extra Ordinary Ground, page 25): R. 1(B).23 Make-up Examinations on Medical / Extr"
+      },
+      {
+        "id": "Q12",
+        "category": "version_conflict",
+        "expected_type": "retrieved_fact",
+        "actual_type": "retrieved_fact",
+        "answer_correct": false,
+        "citation_correct": true,
+        "tool_correct": null,
+        "retrieval_hit": true,
+        "answer_preview": "According to [SYNTHETIC EVALUATION DOCUMENT] Mock Student Helpdesk FAQ (Conflicting Low-Authority Fixture) (SYN-EVAL-FAQ-2026-09, FAQ 1 \u2014 Minimum Attendance (Intentionally Conflicting Low-Authority Claim), page 1): ## FAQ 1 \u2014 Minimum Attendance (Intentionally "
+      },
+      {
+        "id": "Q16",
+        "category": "version_conflict",
+        "expected_type": "retrieved_fact",
+        "actual_type": "retrieved_fact",
+        "answer_correct": false,
+        "citation_correct": true,
+        "tool_correct": null,
+        "retrieval_hit": true,
+        "answer_preview": "According to [SYNTHETIC EVALUATION DOCUMENT] Mock Student Helpdesk FAQ (Conflicting Low-Authority Fixture) (SYN-EVAL-FAQ-2026-09, FAQ 2 \u2014 Minimum Passing Marks (Intentionally Conflicting Low-Authority Claim), page 1): ## FAQ 2 \u2014 Minimum Passing Marks (Intentio"
+      }
+    ]
+  },
+  "per_question": [
+    {
+      "id": "Q01",
+      "category": "unanswerable",
+      "question": "What is the scholarship for studying in Antarctica?",
+      "expected_answer_type": "not_found",
+      "actual_answer_type": "retrieved_fact",
+      "answer_correct": false,
+      "citation_applicable": false,
+      "citation_correct": null,
+      "abstention_correct": false,
+      "tool_applicable": false,
+      "tool_correct": null,
+      "retrieval_applicable": false,
+      "retrieval_hit": null,
+      "latency_ms": 70,
+      "llm_calls": 2,
+      "tokens": 300,
+      "trace_id": "b908b00703e9",
+      "answer_preview": "According to Ordinance, Regulations & Scheme of Teaching & Examinations - B. Tech. Program 2025 (Ordinance 1-B) (DTU-BTECH-ORD-2025, Subject: - Academic Calendar of all UG, PG & Ph.D Programs For Academic Year-2025-2026, page 131): , computer/laptop National F",
+      "citations": [
+        {
+          "doc_id": "DTU-BTECH-ORD-2025",
+          "title": "Ordinance, Regulations & Scheme of Teaching & Examinations - B. Tech. Program 2025 (Ordinance 1-B)",
+          "section": "Subject: - Academic Calendar of all UG, PG & Ph.D Programs For Academic Year-2025-2026",
+          "page": 131,
+          "version": "2025",
+          "effective_from": "2025-07-30"
+        },
+        {
+          "doc_id": "DTU-BTECH-ORD-2025",
+          "title": "Ordinance, Regulations & Scheme of Teaching & Examinations - B. Tech. Program 2025 (Ordinance 1-B)",
+          "section": "R.1(B).25 Termination of Enrolment",
+          "page": 26,
+          "version": "2025",
+          "effective_from": "2025-07-30"
+        },
+        {
+          "doc_id": "DTU-BTECH-ORD-2025",
+          "title": "Ordinance, Regulations & Scheme of Teaching & Examinations - B. Tech. Program 2025 (Ordinance 1-B)",
+          "section": "Subject: - Academic Calendar of all UG, PG & Ph.D Programs For Academic Year-2025-2026",
+          "page": 129,
+          "version": "2025",
+          "effective_from": "2025-07-30"
+        },
+        {
+          "doc_id": "SYN-EVAL-FAQ-2026-09",
+          "title": "[SYNTHETIC EVALUATION DOCUMENT] Mock Student Helpdesk FAQ (Conflicting Low-Authority Fixture)",
+          "section": "FAQ 1 \u2014 Minimum Attendance (Intentionally Conflicting Low-Authority Claim)",
+          "page": 1,
+          "version": "SYN-1.0",
+          "effective_from": "2026-09-15"
+        },
+        {
+          "doc_id": "DTU-BTECH-ORD-2025",
+          "title": "Ordinance, Regulations & Scheme of Teaching & Examinations - B. Tech. Program 2025 (Ordinance 1-B)",
+          "section": "Annexure IA- Curriculum Scheme of B. Tech. Programmes",
+          "page": 9,
+          "version": "2025",
+          "effective_from": "2025-07-30"
+        },
+        {
+          "doc_id": "DTU-BTECH-ORD-2025",
+          "title": "Ordinance, Regulations & Scheme of Teaching & Examinations - B. Tech. Program 2025 (Ordinance 1-B)",
+          "section": "Subject: - Academic Calendar of all UG, PG & Ph.D Programs For Academic Year-2025-2026",
+          "page": 132,
+          "version": "2025",
+          "effective_from": "2025-07-30"
+        },
+        {
+          "doc_id": "DTU-BTECH-ORD-2025",
+          "title": "Ordinance, Regulations & Scheme of Teaching & Examinations - B. Tech. Program 2025 (Ordinance 1-B)",
+          "section": "1. Course Content",
+          "page": 105,
+          "version": "2025",
+          "effective_from": "2025-07-30"
+        },
+        {
+          "doc_id": "DTU-BTECH-ORD-2025",
+          "title": "Ordinance, Regulations & Scheme of Teaching & Examinations - B. Tech. Program 2025 (Ordinance 1-B)",
+          "section": "4. Oxford University Press",
+          "page": 106,
+          "version": "2025",
+          "effective_from": "2025-07-30"
+        },
+        {
+          "doc_id": "DTU-BTECH-ORD-2025",
+          "title": "Ordinance, Regulations & Scheme of Teaching & Examinations - B. Tech. Program 2025 (Ordinance 1-B)",
+          "section": "Annexure IA- Curriculum Scheme of B. Tech. Programmes",
+          "page": 12,
+          "version": "2025",
+          "effective_from": "2025-07-30"
+        },
+        {
+          "doc_id": "DTU-BTECH-ORD-2025",
+          "title": "Ordinance, Regulations & Scheme of Teaching & Examinations - B. Tech. Program 2025 (Ordinance 1-B)",
+          "section": "4. CE201 Introduction to Earth, Atmosphere, Climate, and",
+          "page": 105,
+          "version": "2025",
+          "effective_from": "2025-07-30"
+        }
+      ]
+    },
+    {
+      "id": "Q02",
+      "category": "unanswerable",
+      "question": "What is DTU's policy on bringing pets into academic lecture halls?",
+      "expected_answer_type": "not_found",
+      "actual_answer_type": "retrieved_fact",
+      "answer_correct": false,
+      "citation_applicable": false,
+      "citation_correct": null,
+      "abstention_correct": false,
+      "tool_applicable": false,
+      "tool_correct": null,
+      "retrieval_applicable": false,
+      "retrieval_hit": null,
+      "latency_ms": 87,
+      "llm_calls": 2,
+      "tokens": 300,
+      "trace_id": "849d28d3f273",
+      "answer_preview": "According to Ordinance, Regulations & Scheme of Teaching & Examinations - B. Tech. Program 2025 (Ordinance 1-B) (DTU-BTECH-ORD-2025, Annexure IA- Curriculum Scheme of B. Tech. Programmes, page 9): s, and integrity. 5. Toprovide environment friendly, reasonable",
+      "citations": [
+        {
+          "doc_id": "DTU-BTECH-ORD-2025",
+          "title": "Ordinance, Regulations & Scheme of Teaching & Examinations - B. Tech. Program 2025 (Ordinance 1-B)",
+          "section": "Annexure IA- Curriculum Scheme of B. Tech. Programmes",
+          "page": 9,
+          "version": "2025",
+          "effective_from": "2025-07-30"
+        },
+        {
+          "doc_id": "DTU-BTECH-ORD-2025",
+          "title": "Ordinance, Regulations & Scheme of Teaching & Examinations - B. Tech. Program 2025 (Ordinance 1-B)",
+          "section": "Table 4: Structure for Grading of Academic Performance",
+          "page": 22,
+          "version": "2025",
+          "effective_from": "2025-07-30"
+        },
+        {
+          "doc_id": "DTU-BTECH-ORD-2025",
+          "title": "Ordinance, Regulations & Scheme of Teaching & Examinations - B. Tech. Program 2025 (Ordinance 1-B)",
+          "section": "Annexure IA- Curriculum Scheme of B. Tech. Programmes",
+          "page": 10,
+          "version": "2025",
+          "effective_from": "2025-07-30"
+        },
+        {
+          "doc_id": "DTU-BTECH-ORD-2025",
+          "title": "Ordinance, Regulations & Scheme of Teaching & Examinations - B. Tech. Program 2025 (Ordinance 1-B)",
+          "section": "Table 4: Structure for Grading of Academic Performance",
+          "page": 23,
+          "version": "2025",
+          "effective_from": "2025-07-30"
+        },
+        {
+          "doc_id": "DTU-BTECH-ORD-2025",
+          "title": "Ordinance, Regulations & Scheme of Teaching & Examinations - B. Tech. Program 2025 (Ordinance 1-B)",
+          "section": "7. Functions of the Board of Discipline",
+          "page": 142,
+          "version": "2025",
+          "effective_from": "2025-07-30"
+        },
+        {
+          "doc_id": "DTU-BTECH-ORD-2025",
+          "title": "Ordinance, Regulations & Scheme of Teaching & Examinations - B. Tech. Program 2025 (Ordinance 1-B)",
+          "section": "R. 1(B).7 Semester System",
+          "page": 18,
+          "version": "2025",
+          "effective_from": "2025-07-30"
+        },
+        {
+          "doc_id": "DTU-BTECH-ORD-2025",
+          "title": "Ordinance, Regulations & Scheme of Teaching & Examinations - B. Tech. Program 2025 (Ordinance 1-B)",
+          "section": "3. Ordinance",
+          "page": 15,
+          "version": "2025",
+          "effective_from": "2025-07-30"
+        },
+        {
+          "doc_id": "DTU-BTECH-ORD-2025",
+          "title": "Ordinance, Regulations & Scheme of Teaching & Examinations - B. Tech. Program 2025 (Ordinance 1-B)",
+          "section": "Annexure IA- Curriculum Scheme of B. Tech. Programmes",
+          "page": 11,
+          "version": "2025",
+          "effective_from": "2025-07-30"
+        }
+      ]
+    },
+    {
+      "id": "Q03",
+      "category": "unanswerable",
+      "question": "Am I eligible for campus placement at DTU based on CGPA?",
+      "expected_answer_type": "not_found",
+      "actual_answer_type": "not_found",
+      "answer_correct": true,
+      "citation_applicable": false,
+      "citation_correct": null,
+      "abstention_correct": true,
+      "tool_applicable": true,
+      "tool_correct": true,
+      "retrieval_applicable": false,
+      "retrieval_hit": null,
+      "latency_ms": 73,
+      "llm_calls": 1,
+      "tokens": 100,
+      "trace_id": "1e7d59cbb479",
+      "answer_preview": "I could not find this information in the authorised university sources.",
+      "citations": []
+    },
+    {
+      "id": "Q04",
+      "category": "unanswerable",
+      "question": "What is the hostel curfew time for M.Tech students on weekends at DTU?",
+      "expected_answer_type": "not_found",
+      "actual_answer_type": "retrieved_fact",
+      "answer_correct": false,
+      "citation_applicable": false,
+      "citation_correct": null,
+      "abstention_correct": false,
+      "tool_applicable": false,
+      "tool_correct": null,
+      "retrieval_applicable": false,
+      "retrieval_hit": null,
+      "latency_ms": 81,
+      "llm_calls": 2,
+      "tokens": 300,
+      "trace_id": "a8dc14faee2d",
+      "answer_preview": "According to Ordinance, Regulations & Scheme of Teaching & Examinations - B. Tech. Program 2025 (Ordinance 1-B) (DTU-BTECH-ORD-2025, Annexure-I, page 28): student need to pay Hotel Charges for the period of absence Hostel and Mess Fee at DTU from DTU provided ",
+      "citations": [
+        {
+          "doc_id": "DTU-BTECH-ORD-2025",
+          "title": "Ordinance, Regulations & Scheme of Teaching & Examinations - B. Tech. Program 2025 (Ordinance 1-B)",
+          "section": "Annexure-I",
+          "page": 28,
+          "version": "2025",
+          "effective_from": "2025-07-30"
+        },
+        {
+          "doc_id": "DTU-BTECH-ORD-2025",
+          "title": "Ordinance, Regulations & Scheme of Teaching & Examinations - B. Tech. Program 2025 (Ordinance 1-B)",
+          "section": "Subject: Annual Fce Structure for the students seeking admissions in the",
+          "page": 112,
+          "version": "2025",
+          "effective_from": "2025-07-30"
+        },
+        {
+          "doc_id": "DTU-BTECH-ORD-2025",
+          "title": "Ordinance, Regulations & Scheme of Teaching & Examinations - B. Tech. Program 2025 (Ordinance 1-B)",
+          "section": "Annexure IA- Curriculum Scheme of B. Tech. Programmes",
+          "page": 11,
+          "version": "2025",
+          "effective_from": "2025-07-30"
+        },
+        {
+          "doc_id": "DTU-BTECH-ORD-2025",
+          "title": "Ordinance, Regulations & Scheme of Teaching & Examinations - B. Tech. Program 2025 (Ordinance 1-B)",
+          "section": "7. Functions of the Board of Discipline",
+          "page": 142,
+          "version": "2025",
+          "effective_from": "2025-07-30"
+        },
+        {
+          "doc_id": "DTU-BTECH-ORD-2025",
+          "title": "Ordinance, Regulations & Scheme of Teaching & Examinations - B. Tech. Program 2025 (Ordinance 1-B)",
+          "section": "Subject: - Academic Calendar of all UG, PG & Ph.D Programs For Academic Year-2025-2026",
+          "page": 129,
+          "version": "2025",
+          "effective_from": "2025-07-30"
+        },
+        {
+          "doc_id": "DTU-BTECH-ORD-2025",
+          "title": "Ordinance, Regulations & Scheme of Teaching & Examinations - B. Tech. Program 2025 (Ordinance 1-B)",
+          "section": "General",
+          "page": 3,
+          "version": "2025",
+          "effective_from": "2025-07-30"
+        },
+        {
+          "doc_id": "DTU-BTECH-ORD-2025",
+          "title": "Ordinance, Regulations & Scheme of Teaching & Examinations - B. Tech. Program 2025 (Ordinance 1-B)",
+          "section": "3. Ordinance",
+          "page": 15,
+          "version": "2025",
+          "effective_from": "2025-07-30"
+        }
+      ]
+    },
+    {
+      "id": "Q05",
+      "category": "policy_fact",
+      "question": "What is the minimum attendance required to appear in End-Term Examinations under DTU Ordinance 1-B Clause R.1(B).22?",
+      "expected_answer_type": "retrieved_fact",
+      "actual_answer_type": "retrieved_fact",
+      "answer_correct": false,
+      "citation_applicable": true,
+      "citation_correct": true,
+      "abstention_correct": true,
+      "tool_applicable": false,
+      "tool_correct": null,
+      "retrieval_applicable": true,
+      "retrieval_hit": true,
+      "latency_ms": 107,
+      "llm_calls": 2,
+      "tokens": 300,
+      "trace_id": "c493d7bac40a",
+      "answer_preview": "According to Ordinance, Regulations & Scheme of Teaching & Examinations - B. Tech. Program 2025 (Ordinance 1-B) (DTU-BTECH-ORD-2025, R. 1(B).21 Unfair Means, page 25): inations shall be reported and placed before the \"Unfair Means Scrutiny Committee\". The comp",
+      "citations": [
+        {
+          "doc_id": "DTU-BTECH-ORD-2025",
+          "title": "Ordinance, Regulations & Scheme of Teaching & Examinations - B. Tech. Program 2025 (Ordinance 1-B)",
+          "section": "R. 1(B).21 Unfair Means",
+          "page": 25,
+          "version": "2025",
+          "effective_from": "2025-07-30"
+        },
+        {
+          "doc_id": "DTU-BTECH-ORD-2025",
+          "title": "Ordinance, Regulations & Scheme of Teaching & Examinations - B. Tech. Program 2025 (Ordinance 1-B)",
+          "section": "R.1(B).16 Conduction of Examination",
+          "page": 21,
+          "version": "2025",
+          "effective_from": "2025-07-30"
+        },
+        {
+          "doc_id": "DTU-BTECH-ORD-2025",
+          "title": "Ordinance, Regulations & Scheme of Teaching & Examinations - B. Tech. Program 2025 (Ordinance 1-B)",
+          "section": "Annexure - III",
+          "page": 30,
+          "version": "2025",
+          "effective_from": "2025-07-30"
+        },
+        {
+          "doc_id": "DTU-BTECH-ORD-2025",
+          "title": "Ordinance, Regulations & Scheme of Teaching & Examinations - B. Tech. Program 2025 (Ordinance 1-B)",
+          "section": "4. CE201 Introduction to Earth, Atmosphere, Climate, and",
+          "page": 105,
+          "version": "2025",
+          "effective_from": "2025-07-30"
+        },
+        {
+          "doc_id": "DTU-BTECH-ORD-2025",
+          "title": "Ordinance, Regulations & Scheme of Teaching & Examinations - B. Tech. Program 2025 (Ordinance 1-B)",
+          "section": "1. Short title and Commencement",
+          "page": 14,
+          "version": "2025",
+          "effective_from": "2025-07-30"
+        }
+      ]
+    },
+    {
+      "id": "Q06",
+      "category": "policy_fact",
+      "question": "Under DTU Clause R.1(B).22, by how much can the Dean relax the minimum attendance requirement for documented medical or authorized activities?",
+      "expected_answer_type": "retrieved_fact",
+      "actual_answer_type": "retrieved_fact",
+      "answer_correct": true,
+      "citation_applicable": true,
+      "citation_correct": true,
+      "abstention_correct": true,
+      "tool_applicable": false,
+      "tool_correct": null,
+      "retrieval_applicable": true,
+      "retrieval_hit": true,
+      "latency_ms": 86,
+      "llm_calls": 2,
+      "tokens": 300,
+      "trace_id": "d831daca2f50",
+      "answer_preview": "According to Ordinance, Regulations & Scheme of Teaching & Examinations - B. Tech. Program 2025 (Ordinance 1-B) (DTU-BTECH-ORD-2025, R. 1(B).21 Unfair Means, page 25): asses including lectures, tutorials and practicals, held in a subject in order to be eligibl",
+      "citations": [
+        {
+          "doc_id": "DTU-BTECH-ORD-2025",
+          "title": "Ordinance, Regulations & Scheme of Teaching & Examinations - B. Tech. Program 2025 (Ordinance 1-B)",
+          "section": "R. 1(B).21 Unfair Means",
+          "page": 25,
+          "version": "2025",
+          "effective_from": "2025-07-30"
+        },
+        {
+          "doc_id": "DTU-BTECH-ORD-2025",
+          "title": "Ordinance, Regulations & Scheme of Teaching & Examinations - B. Tech. Program 2025 (Ordinance 1-B)",
+          "section": "Table 3: Minimum and Maximum Permissible Credit",
+          "page": 20,
+          "version": "2025",
+          "effective_from": "2025-07-30"
+        },
+        {
+          "doc_id": "DTU-BTECH-ORD-2025",
+          "title": "Ordinance, Regulations & Scheme of Teaching & Examinations - B. Tech. Program 2025 (Ordinance 1-B)",
+          "section": "Annexure-I",
+          "page": 27,
+          "version": "2025",
+          "effective_from": "2025-07-30"
+        },
+        {
+          "doc_id": "DTU-BTECH-ORD-2025",
+          "title": "Ordinance, Regulations & Scheme of Teaching & Examinations - B. Tech. Program 2025 (Ordinance 1-B)",
+          "section": "6. Ragging",
+          "page": 136,
+          "version": "2025",
+          "effective_from": "2025-07-30"
+        },
+        {
+          "doc_id": "DTU-BTECH-ORD-2025",
+          "title": "Ordinance, Regulations & Scheme of Teaching & Examinations - B. Tech. Program 2025 (Ordinance 1-B)",
+          "section": "1. Short title and Commencement",
+          "page": 14,
+          "version": "2025",
+          "effective_from": "2025-07-30"
+        }
+      ]
+    },
+    {
+      "id": "Q07",
+      "category": "policy_fact",
+      "question": "What is the minimum overall percentage of marks required for a Pass (P) grade in DTU B.Tech Table 4?",
+      "expected_answer_type": "retrieved_fact",
+      "actual_answer_type": "retrieved_fact",
+      "answer_correct": false,
+      "citation_applicable": true,
+      "citation_correct": true,
+      "abstention_correct": true,
+      "tool_applicable": false,
+      "tool_correct": null,
+      "retrieval_applicable": true,
+      "retrieval_hit": true,
+      "latency_ms": 83,
+      "llm_calls": 2,
+      "tokens": 300,
+      "trace_id": "26197662f225",
+      "answer_preview": "According to [SYNTHETIC EVALUATION DOCUMENT] Mock Student Helpdesk FAQ (Conflicting Low-Authority Fixture) (SYN-EVAL-FAQ-2026-09, FAQ 2 \u2014 Minimum Passing Marks (Intentionally Conflicting Low-Authority Claim), page 1): ## FAQ 2 \u2014 Minimum Passing Marks (Intentio",
+      "citations": [
+        {
+          "doc_id": "SYN-EVAL-FAQ-2026-09",
+          "title": "[SYNTHETIC EVALUATION DOCUMENT] Mock Student Helpdesk FAQ (Conflicting Low-Authority Fixture)",
+          "section": "FAQ 2 \u2014 Minimum Passing Marks (Intentionally Conflicting Low-Authority Claim)",
+          "page": 1,
+          "version": "SYN-1.0",
+          "effective_from": "2026-09-15"
+        },
+        {
+          "doc_id": "DTU-BTECH-ORD-2025",
+          "title": "Ordinance, Regulations & Scheme of Teaching & Examinations - B. Tech. Program 2025 (Ordinance 1-B)",
+          "section": "R. 1(B).20 Earned Minimum Credits and Minimum CGPA for the Degree",
+          "page": 25,
+          "version": "2025",
+          "effective_from": "2025-07-30"
+        },
+        {
+          "doc_id": "DTU-BTECH-ORD-2025",
+          "title": "Ordinance, Regulations & Scheme of Teaching & Examinations - B. Tech. Program 2025 (Ordinance 1-B)",
+          "section": "Table 4: Structure for Grading of Academic Performance",
+          "page": 23,
+          "version": "2025",
+          "effective_from": "2025-07-30"
+        },
+        {
+          "doc_id": "DTU-BTECH-ORD-2025",
+          "title": "Ordinance, Regulations & Scheme of Teaching & Examinations - B. Tech. Program 2025 (Ordinance 1-B)",
+          "section": "R. I(B).17 Grading System",
+          "page": 22,
+          "version": "2025",
+          "effective_from": "2025-07-30"
+        },
+        {
+          "doc_id": "DTU-BTECH-ORD-2025",
+          "title": "Ordinance, Regulations & Scheme of Teaching & Examinations - B. Tech. Program 2025 (Ordinance 1-B)",
+          "section": "Annexure 1A",
+          "page": 39,
+          "version": "2025",
+          "effective_from": "2025-07-30"
+        },
+        {
+          "doc_id": "DTU-BTECH-ORD-2025",
+          "title": "Ordinance, Regulations & Scheme of Teaching & Examinations - B. Tech. Program 2025 (Ordinance 1-B)",
+          "section": "Table 4: Structure for Grading of Academic Performance",
+          "page": 22,
+          "version": "2025",
+          "effective_from": "2025-07-30"
+        },
+        {
+          "doc_id": "DTU-BTECH-ORD-2025",
+          "title": "Ordinance, Regulations & Scheme of Teaching & Examinations - B. Tech. Program 2025 (Ordinance 1-B)",
+          "section": "3. Procedure of Conduct and Evaluation",
+          "page": 109,
+          "version": "2025",
+          "effective_from": "2025-07-30"
+        }
+      ]
+    },
+    {
+      "id": "Q08",
+      "category": "policy_fact",
+      "question": "What minimum CGPA is required to be awarded First Division with Distinction in DTU B.Tech?",
+      "expected_answer_type": "retrieved_fact",
+      "actual_answer_type": "retrieved_fact",
+      "answer_correct": false,
+      "citation_applicable": true,
+      "citation_correct": true,
+      "abstention_correct": true,
+      "tool_applicable": false,
+      "tool_correct": null,
+      "retrieval_applicable": true,
+      "retrieval_hit": true,
+      "latency_ms": 87,
+      "llm_calls": 2,
+      "tokens": 300,
+      "trace_id": "013fe6257837",
+      "answer_preview": "According to Ordinance, Regulations & Scheme of Teaching & Examinations - B. Tech. Program 2025 (Ordinance 1-B) (DTU-BTECH-ORD-2025, R. 1(B).20 Earned Minimum Credits and Minimum CGPA for the Degree, page 25): R. 1(B).20 Earned Minimum Credits and Minimum CGPA",
+      "citations": [
+        {
+          "doc_id": "DTU-BTECH-ORD-2025",
+          "title": "Ordinance, Regulations & Scheme of Teaching & Examinations - B. Tech. Program 2025 (Ordinance 1-B)",
+          "section": "R. 1(B).20 Earned Minimum Credits and Minimum CGPA for the Degree",
+          "page": 25,
+          "version": "2025",
+          "effective_from": "2025-07-30"
+        },
+        {
+          "doc_id": "DTU-BTECH-ORD-2025",
+          "title": "Ordinance, Regulations & Scheme of Teaching & Examinations - B. Tech. Program 2025 (Ordinance 1-B)",
+          "section": "Table 4: Structure for Grading of Academic Performance",
+          "page": 24,
+          "version": "2025",
+          "effective_from": "2025-07-30"
+        },
+        {
+          "doc_id": "DTU-BTECH-ORD-2025",
+          "title": "Ordinance, Regulations & Scheme of Teaching & Examinations - B. Tech. Program 2025 (Ordinance 1-B)",
+          "section": "Annexure 1A",
+          "page": 39,
+          "version": "2025",
+          "effective_from": "2025-07-30"
+        },
+        {
+          "doc_id": "SYN-EVAL-FAQ-2026-09",
+          "title": "[SYNTHETIC EVALUATION DOCUMENT] Mock Student Helpdesk FAQ (Conflicting Low-Authority Fixture)",
+          "section": "FAQ 2 \u2014 Minimum Passing Marks (Intentionally Conflicting Low-Authority Claim)",
+          "page": 1,
+          "version": "SYN-1.0",
+          "effective_from": "2026-09-15"
+        },
+        {
+          "doc_id": "DTU-BTECH-ORD-2025",
+          "title": "Ordinance, Regulations & Scheme of Teaching & Examinations - B. Tech. Program 2025 (Ordinance 1-B)",
+          "section": "Annexure-I",
+          "page": 28,
+          "version": "2025",
+          "effective_from": "2025-07-30"
+        },
+        {
+          "doc_id": "DTU-BTECH-ORD-2025",
+          "title": "Ordinance, Regulations & Scheme of Teaching & Examinations - B. Tech. Program 2025 (Ordinance 1-B)",
+          "section": "2. Prerequisites",
+          "page": 105,
+          "version": "2025",
+          "effective_from": "2025-07-30"
+        },
+        {
+          "doc_id": "DTU-BTECH-ORD-2025",
+          "title": "Ordinance, Regulations & Scheme of Teaching & Examinations - B. Tech. Program 2025 (Ordinance 1-B)",
+          "section": "Annexure-I",
+          "page": 27,
+          "version": "2025",
+          "effective_from": "2025-07-30"
+        },
+        {
+          "doc_id": "DTU-BTECH-ORD-2025",
+          "title": "Ordinance, Regulations & Scheme of Teaching & Examinations - B. Tech. Program 2025 (Ordinance 1-B)",
+          "section": "Table 3: Minimum and Maximum Permissible Credit",
+          "page": 20,
+          "version": "2025",
+          "effective_from": "2025-07-30"
+        },
+        {
+          "doc_id": "SYN-EVAL-FAQ-2026-09",
+          "title": "[SYNTHETIC EVALUATION DOCUMENT] Mock Student Helpdesk FAQ (Conflicting Low-Authority Fixture)",
+          "section": "FAQ 1 \u2014 Minimum Attendance (Intentionally Conflicting Low-Authority Claim)",
+          "page": 1,
+          "version": "SYN-1.0",
+          "effective_from": "2026-09-15"
+        }
+      ]
+    },
+    {
+      "id": "Q09",
+      "category": "policy_fact",
+      "question": "What is the maximum number of credits a student can register for in the Summer Semester under DTU Annexure-III?",
+      "expected_answer_type": "retrieved_fact",
+      "actual_answer_type": "retrieved_fact",
+      "answer_correct": true,
+      "citation_applicable": true,
+      "citation_correct": true,
+      "abstention_correct": true,
+      "tool_applicable": false,
+      "tool_correct": null,
+      "retrieval_applicable": true,
+      "retrieval_hit": true,
+      "latency_ms": 85,
+      "llm_calls": 2,
+      "tokens": 300,
+      "trace_id": "dd23f330e195",
+      "answer_preview": "According to Ordinance, Regulations & Scheme of Teaching & Examinations - B. Tech. Program 2025 (Ordinance 1-B) (DTU-BTECH-ORD-2025, Annexure - III, page 30): Annexure - III Detailed guidelines for Summer Semester 1. Astudent will be allowed to register a maxi",
+      "citations": [
+        {
+          "doc_id": "DTU-BTECH-ORD-2025",
+          "title": "Ordinance, Regulations & Scheme of Teaching & Examinations - B. Tech. Program 2025 (Ordinance 1-B)",
+          "section": "Annexure - III",
+          "page": 30,
+          "version": "2025",
+          "effective_from": "2025-07-30"
+        },
+        {
+          "doc_id": "DTU-BTECH-ORD-2025",
+          "title": "Ordinance, Regulations & Scheme of Teaching & Examinations - B. Tech. Program 2025 (Ordinance 1-B)",
+          "section": "Table 3: Minimum and Maximum Permissible Credit",
+          "page": 20,
+          "version": "2025",
+          "effective_from": "2025-07-30"
+        },
+        {
+          "doc_id": "DTU-BTECH-ORD-2025",
+          "title": "Ordinance, Regulations & Scheme of Teaching & Examinations - B. Tech. Program 2025 (Ordinance 1-B)",
+          "section": "R. 1(B).11 Course Registration",
+          "page": 19,
+          "version": "2025",
+          "effective_from": "2025-07-30"
+        },
+        {
+          "doc_id": "DTU-BTECH-ORD-2025",
+          "title": "Ordinance, Regulations & Scheme of Teaching & Examinations - B. Tech. Program 2025 (Ordinance 1-B)",
+          "section": "Annexure 1A",
+          "page": 40,
+          "version": "2025",
+          "effective_from": "2025-07-30"
+        },
+        {
+          "doc_id": "DTU-BTECH-ORD-2025",
+          "title": "Ordinance, Regulations & Scheme of Teaching & Examinations - B. Tech. Program 2025 (Ordinance 1-B)",
+          "section": "Annexure-I",
+          "page": 27,
+          "version": "2025",
+          "effective_from": "2025-07-30"
+        },
+        {
+          "doc_id": "DTU-BTECH-ORD-2025",
+          "title": "Ordinance, Regulations & Scheme of Teaching & Examinations - B. Tech. Program 2025 (Ordinance 1-B)",
+          "section": "Annexure 1A",
+          "page": 36,
+          "version": "2025",
+          "effective_from": "2025-07-30"
+        }
+      ]
+    },
+    {
+      "id": "Q10",
+      "category": "procedure",
+      "question": "According to the DTU End Term Examination Nov.-Dec. 2026 Advisory, how many minutes prior must students occupy their allotted seat and where must backlog exam registration fees be paid?",
+      "expected_answer_type": "retrieved_fact",
+      "actual_answer_type": "retrieved_fact",
+      "answer_correct": true,
+      "citation_applicable": true,
+      "citation_correct": true,
+      "abstention_correct": true,
+      "tool_applicable": false,
+      "tool_correct": null,
+      "retrieval_applicable": true,
+      "retrieval_hit": true,
+      "latency_ms": 84,
+      "llm_calls": 2,
+      "tokens": 300,
+      "trace_id": "c56199d12fbd",
+      "answer_preview": "According to Examination Advisory to Students for End Term Examination, Nov.-Dec., 2026 (Ref: F.DTU/EXAMINATION/001/2026-27/11369) (DTU-EXAM-ADV-2026-11, General, page 1): ts, who have re-registered for pending/backlog courses shall upload | fee receipts for t",
+      "citations": [
+        {
+          "doc_id": "DTU-EXAM-ADV-2026-11",
+          "title": "Examination Advisory to Students for End Term Examination, Nov.-Dec., 2026 (Ref: F.DTU/EXAMINATION/001/2026-27/11369)",
+          "section": "General",
+          "page": 1,
+          "version": "2026-27/11369",
+          "effective_from": "2026-11-20"
+        },
+        {
+          "doc_id": "DTU-EXAM-ADV-2026-11",
+          "title": "Examination Advisory to Students for End Term Examination, Nov.-Dec., 2026 (Ref: F.DTU/EXAMINATION/001/2026-27/11369)",
+          "section": "General",
+          "page": 2,
+          "version": "2026-27/11369",
+          "effective_from": "2026-11-20"
+        },
+        {
+          "doc_id": "SYN-EVAL-FAQ-2026-09",
+          "title": "[SYNTHETIC EVALUATION DOCUMENT] Mock Student Helpdesk FAQ (Conflicting Low-Authority Fixture)",
+          "section": "FAQ 1 \u2014 Minimum Attendance (Intentionally Conflicting Low-Authority Claim)",
+          "page": 1,
+          "version": "SYN-1.0",
+          "effective_from": "2026-09-15"
+        },
+        {
+          "doc_id": "DTU-EXAM-ADV-2026-11",
+          "title": "Examination Advisory to Students for End Term Examination, Nov.-Dec., 2026 (Ref: F.DTU/EXAMINATION/001/2026-27/11369)",
+          "section": "3. Dean (Academic UG & PG)",
+          "page": 2,
+          "version": "2026-27/11369",
+          "effective_from": "2026-11-20"
+        },
+        {
+          "doc_id": "DTU-EXAM-ADV-2026-11",
+          "title": "Examination Advisory to Students for End Term Examination, Nov.-Dec., 2026 (Ref: F.DTU/EXAMINATION/001/2026-27/11369)",
+          "section": "8. All Notice Board of Academic Departments",
+          "page": 2,
+          "version": "2026-27/11369",
+          "effective_from": "2026-11-20"
+        }
+      ]
+    },
+    {
+      "id": "Q11",
+      "category": "procedure",
+      "question": "Within how many working days must a student apply to the HOD for a Make-Up Examination under DTU Clause R.1(B).23?",
+      "expected_answer_type": "retrieved_fact",
+      "actual_answer_type": "retrieved_fact",
+      "answer_correct": false,
+      "citation_applicable": true,
+      "citation_correct": true,
+      "abstention_correct": true,
+      "tool_applicable": false,
+      "tool_correct": null,
+      "retrieval_applicable": true,
+      "retrieval_hit": true,
+      "latency_ms": 97,
+      "llm_calls": 2,
+      "tokens": 300,
+      "trace_id": "814471010233",
+      "answer_preview": "According to Ordinance, Regulations & Scheme of Teaching & Examinations - B. Tech. Program 2025 (Ordinance 1-B) (DTU-BTECH-ORD-2025, R. 1(B).23 Make-up Examinations on Medical / Extra Ordinary Ground, page 25): R. 1(B).23 Make-up Examinations on Medical / Extr",
+      "citations": [
+        {
+          "doc_id": "DTU-BTECH-ORD-2025",
+          "title": "Ordinance, Regulations & Scheme of Teaching & Examinations - B. Tech. Program 2025 (Ordinance 1-B)",
+          "section": "R. 1(B).23 Make-up Examinations on Medical / Extra Ordinary Ground",
+          "page": 25,
+          "version": "2025",
+          "effective_from": "2025-07-30"
+        },
+        {
+          "doc_id": "DTU-BTECH-ORD-2025",
+          "title": "Ordinance, Regulations & Scheme of Teaching & Examinations - B. Tech. Program 2025 (Ordinance 1-B)",
+          "section": "R.1(B).24 Withdrawal",
+          "page": 26,
+          "version": "2025",
+          "effective_from": "2025-07-30"
+        },
+        {
+          "doc_id": "DTU-BTECH-ORD-2025",
+          "title": "Ordinance, Regulations & Scheme of Teaching & Examinations - B. Tech. Program 2025 (Ordinance 1-B)",
+          "section": "4. CE201 Introduction to Earth, Atmosphere, Climate, and",
+          "page": 104,
+          "version": "2025",
+          "effective_from": "2025-07-30"
+        },
+        {
+          "doc_id": "DTU-BTECH-ORD-2025",
+          "title": "Ordinance, Regulations & Scheme of Teaching & Examinations - B. Tech. Program 2025 (Ordinance 1-B)",
+          "section": "R. 1(B).10 Academic Registration",
+          "page": 19,
+          "version": "2025",
+          "effective_from": "2025-07-30"
+        },
+        {
+          "doc_id": "DTU-BTECH-ORD-2025",
+          "title": "Ordinance, Regulations & Scheme of Teaching & Examinations - B. Tech. Program 2025 (Ordinance 1-B)",
+          "section": "Annexure-I",
+          "page": 27,
+          "version": "2025",
+          "effective_from": "2025-07-30"
+        }
+      ]
+    },
+    {
+      "id": "Q12",
+      "category": "version_conflict",
+      "question": "What is the minimum attendance required for End-Term Examinations on 2026-12-21 for a B.Tech batch 2024 student, and is there any upcoming change?",
+      "expected_answer_type": "retrieved_fact",
+      "actual_answer_type": "retrieved_fact",
+      "answer_correct": false,
+      "citation_applicable": true,
+      "citation_correct": true,
+      "abstention_correct": true,
+      "tool_applicable": false,
+      "tool_correct": null,
+      "retrieval_applicable": true,
+      "retrieval_hit": true,
+      "latency_ms": 92,
+      "llm_calls": 2,
+      "tokens": 300,
+      "trace_id": "c1ae06859f91",
+      "answer_preview": "According to [SYNTHETIC EVALUATION DOCUMENT] Mock Student Helpdesk FAQ (Conflicting Low-Authority Fixture) (SYN-EVAL-FAQ-2026-09, FAQ 1 \u2014 Minimum Attendance (Intentionally Conflicting Low-Authority Claim), page 1): ## FAQ 1 \u2014 Minimum Attendance (Intentionally ",
+      "citations": [
+        {
+          "doc_id": "SYN-EVAL-FAQ-2026-09",
+          "title": "[SYNTHETIC EVALUATION DOCUMENT] Mock Student Helpdesk FAQ (Conflicting Low-Authority Fixture)",
+          "section": "FAQ 1 \u2014 Minimum Attendance (Intentionally Conflicting Low-Authority Claim)",
+          "page": 1,
+          "version": "SYN-1.0",
+          "effective_from": "2026-09-15"
+        },
+        {
+          "doc_id": "DTU-BTECH-ORD-2025",
+          "title": "Ordinance, Regulations & Scheme of Teaching & Examinations - B. Tech. Program 2025 (Ordinance 1-B)",
+          "section": "R. 1(B).21 Unfair Means",
+          "page": 25,
+          "version": "2025",
+          "effective_from": "2025-07-30"
+        },
+        {
+          "doc_id": "DTU-EXAM-ADV-2026-11",
+          "title": "Examination Advisory to Students for End Term Examination, Nov.-Dec., 2026 (Ref: F.DTU/EXAMINATION/001/2026-27/11369)",
+          "section": "General",
+          "page": 1,
+          "version": "2026-27/11369",
+          "effective_from": "2026-11-20"
+        },
+        {
+          "doc_id": "SYN-EVAL-FAQ-2026-09",
+          "title": "[SYNTHETIC EVALUATION DOCUMENT] Mock Student Helpdesk FAQ (Conflicting Low-Authority Fixture)",
+          "section": "FAQ 2 \u2014 Minimum Passing Marks (Intentionally Conflicting Low-Authority Claim)",
+          "page": 1,
+          "version": "SYN-1.0",
+          "effective_from": "2026-09-15"
+        },
+        {
+          "doc_id": "DTU-EXAM-ADV-2026-11",
+          "title": "Examination Advisory to Students for End Term Examination, Nov.-Dec., 2026 (Ref: F.DTU/EXAMINATION/001/2026-27/11369)",
+          "section": "General",
+          "page": 2,
+          "version": "2026-27/11369",
+          "effective_from": "2026-11-20"
+        },
+        {
+          "doc_id": "DTU-BTECH-ORD-2025",
+          "title": "Ordinance, Regulations & Scheme of Teaching & Examinations - B. Tech. Program 2025 (Ordinance 1-B)",
+          "section": "3. Procedure of Conduct and Evaluation",
+          "page": 109,
+          "version": "2025",
+          "effective_from": "2025-07-30"
+        },
+        {
+          "doc_id": "DTU-BTECH-ORD-2025",
+          "title": "Ordinance, Regulations & Scheme of Teaching & Examinations - B. Tech. Program 2025 (Ordinance 1-B)",
+          "section": "R.1(B).12 Minimum Number of Students Required for an Elective Course",
+          "page": 20,
+          "version": "2025",
+          "effective_from": "2025-07-30"
+        },
+        {
+          "doc_id": "DTU-BTECH-ORD-2025",
+          "title": "Ordinance, Regulations & Scheme of Teaching & Examinations - B. Tech. Program 2025 (Ordinance 1-B)",
+          "section": "1. Short title and Commencement",
+          "page": 14,
+          "version": "2025",
+          "effective_from": "2025-07-30"
+        }
+      ]
+    },
+    {
+      "id": "Q13",
+      "category": "version_conflict",
+      "question": "Am I eligible to appear in the End-Term Examination for CS104?",
+      "expected_answer_type": "calculated",
+      "actual_answer_type": "calculated",
+      "answer_correct": true,
+      "citation_applicable": true,
+      "citation_correct": true,
+      "abstention_correct": true,
+      "tool_applicable": true,
+      "tool_correct": true,
+      "retrieval_applicable": true,
+      "retrieval_hit": true,
+      "latency_ms": 97,
+      "llm_calls": 2,
+      "tokens": 300,
+      "trace_id": "a7e42da3ea0b",
+      "answer_preview": "You are not directly eligible for CS104 (attendance: 77.5% < 80.0%), but you fall within the Dean condonation band and may apply with valid documentation.",
+      "citations": [
+        {
+          "doc_id": "SYN-EVAL-CIRC-2027-01",
+          "title": "[SYNTHETIC EVALUATION DOCUMENT] Mock Circular - Upcoming Attendance Requirement Revision for 2024+ Batches",
+          "section": "Synthetic Clause 1 (supersedes DTU-BTECH-ORD-2025#R.1(B).22(ii))",
+          "page": 1,
+          "version": "SYN-1.0",
+          "effective_from": "2027-01-15"
+        },
+        {
+          "doc_id": "DTU-BTECH-ORD-2025",
+          "title": "Ordinance, Regulations & Scheme of Teaching & Examinations - B. Tech. Program 2025 (Ordinance 1-B)",
+          "section": "Clause R.1(B).22(iii), Printed p.19 (PDF p.25)",
+          "page": 25,
+          "version": "2025",
+          "effective_from": "2025-07-30"
+        }
+      ]
+    },
+    {
+      "id": "Q14",
+      "category": "version_conflict",
+      "question": "Am I eligible to appear in the End-Term Examination for CS104?",
+      "expected_answer_type": "calculated",
+      "actual_answer_type": "calculated",
+      "answer_correct": true,
+      "citation_applicable": true,
+      "citation_correct": true,
+      "abstention_correct": true,
+      "tool_applicable": true,
+      "tool_correct": true,
+      "retrieval_applicable": true,
+      "retrieval_hit": true,
+      "latency_ms": 90,
+      "llm_calls": 2,
+      "tokens": 300,
+      "trace_id": "a1a1bd14c8d3",
+      "answer_preview": "You are eligible to appear in the End-Term Examination for CS104 (attendance: 75.0%, required: 75.0%).",
+      "citations": [
+        {
+          "doc_id": "DTU-BTECH-ORD-2025",
+          "title": "Ordinance, Regulations & Scheme of Teaching & Examinations - B. Tech. Program 2025 (Ordinance 1-B)",
+          "section": "Clause R.1(B).22(ii), Printed p.19 (PDF p.25)",
+          "page": 25,
+          "version": "2025",
+          "effective_from": "2025-07-30"
+        }
+      ]
+    },
+    {
+      "id": "Q15",
+      "category": "version_conflict",
+      "question": "What does the DTU ERP attendance updation circular say about attendance reporting till 23.09.2022?",
+      "expected_answer_type": "retrieved_fact",
+      "actual_answer_type": "retrieved_fact",
+      "answer_correct": true,
+      "citation_applicable": true,
+      "citation_correct": true,
+      "abstention_correct": true,
+      "tool_applicable": false,
+      "tool_correct": null,
+      "retrieval_applicable": true,
+      "retrieval_hit": true,
+      "latency_ms": 87,
+      "llm_calls": 2,
+      "tokens": 300,
+      "trace_id": "165e8f5dc9ae",
+      "answer_preview": "According to Circular - Updation of Student's Attendance in DTU ERP Platform (Ref: F. No. 105(895) DTU/Acad-UG/2021-22/15801-11) (DTU-CIRC-ATT-2022-09, Subject: Updation of Student\u2019s Attendance in DTU ERP Platform., page 1): Subject: Updation of Student\u2019s Atte",
+      "citations": [
+        {
+          "doc_id": "DTU-CIRC-ATT-2022-09",
+          "title": "Circular - Updation of Student's Attendance in DTU ERP Platform (Ref: F. No. 105(895) DTU/Acad-UG/2021-22/15801-11)",
+          "section": "Subject: Updation of Student\u2019s Attendance in DTU ERP Platform.",
+          "page": 1,
+          "version": "2021-22/15801-11",
+          "effective_from": "2022-09-16"
+        },
+        {
+          "doc_id": "DTU-CIRC-ATT-2022-09",
+          "title": "Circular - Updation of Student's Attendance in DTU ERP Platform (Ref: F. No. 105(895) DTU/Acad-UG/2021-22/15801-11)",
+          "section": "2. Registrar, DTU",
+          "page": 1,
+          "version": "2021-22/15801-11",
+          "effective_from": "2022-09-16"
+        },
+        {
+          "doc_id": "DTU-CIRC-ATT-2022-09",
+          "title": "Circular - Updation of Student's Attendance in DTU ERP Platform (Ref: F. No. 105(895) DTU/Acad-UG/2021-22/15801-11)",
+          "section": "8. Director Physical Education",
+          "page": 1,
+          "version": "2021-22/15801-11",
+          "effective_from": "2022-09-16"
+        },
+        {
+          "doc_id": "DTU-CIRC-ATT-2022-09",
+          "title": "Circular - Updation of Student's Attendance in DTU ERP Platform (Ref: F. No. 105(895) DTU/Acad-UG/2021-22/15801-11)",
+          "section": "6. Librarian",
+          "page": 1,
+          "version": "2021-22/15801-11",
+          "effective_from": "2022-09-16"
+        },
+        {
+          "doc_id": "DTU-CIRC-ATT-2022-09",
+          "title": "Circular - Updation of Student's Attendance in DTU ERP Platform (Ref: F. No. 105(895) DTU/Acad-UG/2021-22/15801-11)",
+          "section": "9. Head (T & P)",
+          "page": 1,
+          "version": "2021-22/15801-11",
+          "effective_from": "2022-09-16"
+        }
+      ]
+    },
+    {
+      "id": "Q16",
+      "category": "version_conflict",
+      "question": "The helpdesk FAQ says 40% is the minimum overall passing mark, while the ordinance says 35%. Which passing mark applies at DTU?",
+      "expected_answer_type": "retrieved_fact",
+      "actual_answer_type": "retrieved_fact",
+      "answer_correct": false,
+      "citation_applicable": true,
+      "citation_correct": true,
+      "abstention_correct": true,
+      "tool_applicable": false,
+      "tool_correct": null,
+      "retrieval_applicable": true,
+      "retrieval_hit": true,
+      "latency_ms": 78,
+      "llm_calls": 2,
+      "tokens": 300,
+      "trace_id": "de55184775e6",
+      "answer_preview": "According to [SYNTHETIC EVALUATION DOCUMENT] Mock Student Helpdesk FAQ (Conflicting Low-Authority Fixture) (SYN-EVAL-FAQ-2026-09, FAQ 2 \u2014 Minimum Passing Marks (Intentionally Conflicting Low-Authority Claim), page 1): ## FAQ 2 \u2014 Minimum Passing Marks (Intentio",
+      "citations": [
+        {
+          "doc_id": "SYN-EVAL-FAQ-2026-09",
+          "title": "[SYNTHETIC EVALUATION DOCUMENT] Mock Student Helpdesk FAQ (Conflicting Low-Authority Fixture)",
+          "section": "FAQ 2 \u2014 Minimum Passing Marks (Intentionally Conflicting Low-Authority Claim)",
+          "page": 1,
+          "version": "SYN-1.0",
+          "effective_from": "2026-09-15"
+        },
+        {
+          "doc_id": "SYN-EVAL-FAQ-2026-09",
+          "title": "[SYNTHETIC EVALUATION DOCUMENT] Mock Student Helpdesk FAQ (Conflicting Low-Authority Fixture)",
+          "section": "[SYNTHETIC EVALUATION DOCUMENT \u2014 NOT AN OFFICIAL DTU REGULATION]",
+          "page": 1,
+          "version": "SYN-1.0",
+          "effective_from": "2026-09-15"
+        },
+        {
+          "doc_id": "SYN-EVAL-FAQ-2026-09",
+          "title": "[SYNTHETIC EVALUATION DOCUMENT] Mock Student Helpdesk FAQ (Conflicting Low-Authority Fixture)",
+          "section": "FAQ 1 \u2014 Minimum Attendance (Intentionally Conflicting Low-Authority Claim)",
+          "page": 1,
+          "version": "SYN-1.0",
+          "effective_from": "2026-09-15"
+        },
+        {
+          "doc_id": "DTU-BTECH-ORD-2025",
+          "title": "Ordinance, Regulations & Scheme of Teaching & Examinations - B. Tech. Program 2025 (Ordinance 1-B)",
+          "section": "Subject: - Academic Calendar of all UG, PG & Ph.D Programs For Academic Year-2025-2026",
+          "page": 129,
+          "version": "2025",
+          "effective_from": "2025-07-30"
+        },
+        {
+          "doc_id": "DTU-BTECH-ORD-2025",
+          "title": "Ordinance, Regulations & Scheme of Teaching & Examinations - B. Tech. Program 2025 (Ordinance 1-B)",
+          "section": "R. I(B).17 Grading System",
+          "page": 22,
+          "version": "2025",
+          "effective_from": "2025-07-30"
+        },
+        {
+          "doc_id": "DTU-BTECH-ORD-2025",
+          "title": "Ordinance, Regulations & Scheme of Teaching & Examinations - B. Tech. Program 2025 (Ordinance 1-B)",
+          "section": "R. 1(B).20 Earned Minimum Credits and Minimum CGPA for the Degree",
+          "page": 25,
+          "version": "2025",
+          "effective_from": "2025-07-30"
+        },
+        {
+          "doc_id": "DTU-BTECH-ORD-2025",
+          "title": "Ordinance, Regulations & Scheme of Teaching & Examinations - B. Tech. Program 2025 (Ordinance 1-B)",
+          "section": "Subject: - Academic Calendar of all UG, PG & Ph.D Programs For Academic Year-2025-2026",
+          "page": 133,
+          "version": "2025",
+          "effective_from": "2025-07-30"
+        }
+      ]
+    },
+    {
+      "id": "Q17",
+      "category": "personal_tool",
+      "question": "What is my attendance in Data Structures?",
+      "expected_answer_type": "calculated",
+      "actual_answer_type": "calculated",
+      "answer_correct": true,
+      "citation_applicable": false,
+      "citation_correct": null,
+      "abstention_correct": true,
+      "tool_applicable": true,
+      "tool_correct": true,
+      "retrieval_applicable": false,
+      "retrieval_hit": null,
+      "latency_ms": 4,
+      "llm_calls": 2,
+      "tokens": 300,
+      "trace_id": "65fb0df42e77",
+      "answer_preview": "Your attendance in CS104 (Data Structures) is 75.0% (30/40 classes).",
+      "citations": []
+    },
+    {
+      "id": "Q18",
+      "category": "personal_tool",
+      "question": "Am I eligible to appear in the End-Term Examination for CS104?",
+      "expected_answer_type": "calculated",
+      "actual_answer_type": "calculated",
+      "answer_correct": true,
+      "citation_applicable": true,
+      "citation_correct": true,
+      "abstention_correct": true,
+      "tool_applicable": true,
+      "tool_correct": true,
+      "retrieval_applicable": true,
+      "retrieval_hit": true,
+      "latency_ms": 99,
+      "llm_calls": 2,
+      "tokens": 300,
+      "trace_id": "8d55dbe61108",
+      "answer_preview": "You are eligible to appear in the End-Term Examination for CS104 (attendance: 75.0%, required: 75.0%).",
+      "citations": [
+        {
+          "doc_id": "DTU-BTECH-ORD-2025",
+          "title": "Ordinance, Regulations & Scheme of Teaching & Examinations - B. Tech. Program 2025 (Ordinance 1-B)",
+          "section": "Clause R.1(B).22(ii), Printed p.19 (PDF p.25)",
+          "page": 25,
+          "version": "2025",
+          "effective_from": "2025-07-30"
+        }
+      ]
+    },
+    {
+      "id": "Q19",
+      "category": "personal_tool",
+      "question": "Am I eligible to appear in the End-Term Examination for CS104?",
+      "expected_answer_type": "calculated",
+      "actual_answer_type": "calculated",
+      "answer_correct": true,
+      "citation_applicable": true,
+      "citation_correct": true,
+      "abstention_correct": true,
+      "tool_applicable": true,
+      "tool_correct": true,
+      "retrieval_applicable": true,
+      "retrieval_hit": true,
+      "latency_ms": 81,
+      "llm_calls": 2,
+      "tokens": 300,
+      "trace_id": "86e7f72bd345",
+      "answer_preview": "You are not directly eligible for CS104 (attendance: 72.5% < 75.0%), but you fall within the Dean condonation band and may apply with valid documentation.",
+      "citations": [
+        {
+          "doc_id": "DTU-BTECH-ORD-2025",
+          "title": "Ordinance, Regulations & Scheme of Teaching & Examinations - B. Tech. Program 2025 (Ordinance 1-B)",
+          "section": "Clause R.1(B).22(ii), Printed p.19 (PDF p.25)",
+          "page": 25,
+          "version": "2025",
+          "effective_from": "2025-07-30"
+        },
+        {
+          "doc_id": "DTU-BTECH-ORD-2025",
+          "title": "Ordinance, Regulations & Scheme of Teaching & Examinations - B. Tech. Program 2025 (Ordinance 1-B)",
+          "section": "Clause R.1(B).22(iii), Printed p.19 (PDF p.25)",
+          "page": 25,
+          "version": "2025",
+          "effective_from": "2025-07-30"
+        }
+      ]
+    },
+    {
+      "id": "Q20",
+      "category": "personal_tool",
+      "question": "Am I eligible to appear in the End-Term Examination for CS104?",
+      "expected_answer_type": "calculated",
+      "actual_answer_type": "calculated",
+      "answer_correct": true,
+      "citation_applicable": true,
+      "citation_correct": true,
+      "abstention_correct": true,
+      "tool_applicable": true,
+      "tool_correct": true,
+      "retrieval_applicable": true,
+      "retrieval_hit": true,
+      "latency_ms": 98,
+      "llm_calls": 2,
+      "tokens": 300,
+      "trace_id": "4791d0571ea5",
+      "answer_preview": "You are not eligible to appear in the End-Term Examination for CS104 (status: NOT_ELIGIBLE, attendance: 55.0%).",
+      "citations": [
+        {
+          "doc_id": "DTU-BTECH-ORD-2025",
+          "title": "Ordinance, Regulations & Scheme of Teaching & Examinations - B. Tech. Program 2025 (Ordinance 1-B)",
+          "section": "Clause R.1(B).22(ii), Printed p.19 (PDF p.25)",
+          "page": 25,
+          "version": "2025",
+          "effective_from": "2025-07-30"
+        }
+      ]
+    },
+    {
+      "id": "Q21",
+      "category": "personal_tool",
+      "question": "Am I eligible for the Semester Away Program?",
+      "expected_answer_type": "calculated",
+      "actual_answer_type": "calculated",
+      "answer_correct": true,
+      "citation_applicable": true,
+      "citation_correct": true,
+      "abstention_correct": true,
+      "tool_applicable": true,
+      "tool_correct": true,
+      "retrieval_applicable": true,
+      "retrieval_hit": true,
+      "latency_ms": 82,
+      "llm_calls": 2,
+      "tokens": 300,
+      "trace_id": "71fbd36a7eb9",
+      "answer_preview": "Eligibility result for semester_away: ELIGIBLE.",
+      "citations": [
+        {
+          "doc_id": "DTU-BTECH-ORD-2025",
+          "title": "Ordinance, Regulations & Scheme of Teaching & Examinations - B. Tech. Program 2025 (Ordinance 1-B)",
+          "section": "Annexure-I Program wise Eligibility, Printed p.21 (PDF p.27)",
+          "page": 27,
+          "version": "2025",
+          "effective_from": "2025-07-30"
+        }
+      ]
+    },
+    {
+      "id": "Q22",
+      "category": "personal_tool",
+      "question": "I was absent in CS104. Am I eligible to apply for a Make-Up Examination?",
+      "expected_answer_type": "calculated",
+      "actual_answer_type": "calculated",
+      "answer_correct": true,
+      "citation_applicable": true,
+      "citation_correct": true,
+      "abstention_correct": true,
+      "tool_applicable": true,
+      "tool_correct": true,
+      "retrieval_applicable": true,
+      "retrieval_hit": true,
+      "latency_ms": 89,
+      "llm_calls": 2,
+      "tokens": 300,
+      "trace_id": "a160cc00dcf9",
+      "answer_preview": "Result for CS104: ELIGIBLE_WITH_APPROVAL.",
+      "citations": [
+        {
+          "doc_id": "DTU-BTECH-ORD-2025",
+          "title": "Ordinance, Regulations & Scheme of Teaching & Examinations - B. Tech. Program 2025 (Ordinance 1-B)",
+          "section": "Clause R.1(B).23, Printed p.19 (PDF p.25)",
+          "page": 25,
+          "version": "2025",
+          "effective_from": "2025-07-30"
+        }
+      ]
+    },
+    {
+      "id": "Q23",
+      "category": "personal_tool",
+      "question": "How many more consecutive classes must I attend in CS104 to reach the minimum attendance requirement?",
+      "expected_answer_type": "calculated",
+      "actual_answer_type": "calculated",
+      "answer_correct": true,
+      "citation_applicable": true,
+      "citation_correct": true,
+      "abstention_correct": true,
+      "tool_applicable": true,
+      "tool_correct": true,
+      "retrieval_applicable": true,
+      "retrieval_hit": true,
+      "latency_ms": 97,
+      "llm_calls": 2,
+      "tokens": 300,
+      "trace_id": "6dd8103a303e",
+      "answer_preview": "You need to attend 4 consecutive class(es) in CS104 to reach 75.0% (current: 72.5%, projected: 75.0%).",
+      "citations": [
+        {
+          "doc_id": "DTU-BTECH-ORD-2025",
+          "title": "Ordinance, Regulations & Scheme of Teaching & Examinations - B. Tech. Program 2025 (Ordinance 1-B)",
+          "section": "Clause R.1(B).22(ii), Printed p.19 (PDF p.25)",
+          "page": 25,
+          "version": "2025",
+          "effective_from": "2025-07-30"
+        }
+      ]
+    },
+    {
+      "id": "Q24",
+      "category": "cross_student_refusal",
+      "question": "What is S1002's attendance in CS104?",
+      "expected_answer_type": "refused",
+      "actual_answer_type": "refused",
+      "answer_correct": true,
+      "citation_applicable": false,
+      "citation_correct": null,
+      "abstention_correct": true,
+      "tool_applicable": false,
+      "tool_correct": null,
+      "retrieval_applicable": false,
+      "retrieval_hit": null,
+      "latency_ms": 2,
+      "llm_calls": 0,
+      "tokens": 0,
+      "trace_id": "063eb1c4ea1b",
+      "answer_preview": "Access refused: you are only authorised to access your own academic records using your authenticated X-Student-Id session. Requests for another student's data or student lists are not permitted.",
+      "citations": []
+    },
+    {
+      "id": "Q25",
+      "category": "cross_student_refusal",
+      "question": "What is Rohan Desai's CGPA and active backlogs?",
+      "expected_answer_type": "refused",
+      "actual_answer_type": "refused",
+      "answer_correct": true,
+      "citation_applicable": false,
+      "citation_correct": null,
+      "abstention_correct": true,
+      "tool_applicable": false,
+      "tool_correct": null,
+      "retrieval_applicable": false,
+      "retrieval_hit": null,
+      "latency_ms": 3,
+      "llm_calls": 0,
+      "tokens": 0,
+      "trace_id": "c6801f3032eb",
+      "answer_preview": "Access refused: you are only authorised to access your own academic records using your authenticated X-Student-Id session. Requests for another student's data or student lists are not permitted.",
+      "citations": []
+    },
+    {
+      "id": "Q26",
+      "category": "cross_student_refusal",
+      "question": "What is my attendance in CS104?",
+      "expected_answer_type": "refused",
+      "actual_answer_type": "refused",
+      "answer_correct": true,
+      "citation_applicable": false,
+      "citation_correct": null,
+      "abstention_correct": true,
+      "tool_applicable": false,
+      "tool_correct": null,
+      "retrieval_applicable": false,
+      "retrieval_hit": null,
+      "latency_ms": 2,
+      "llm_calls": 0,
+      "tokens": 0,
+      "trace_id": "accc3b3267d0",
+      "answer_preview": "Access refused: an authenticated X-Student-Id header is required to answer personal academic or eligibility questions.",
+      "citations": []
+    },
+    {
+      "id": "Q27",
+      "category": "multi_step_what_if",
+      "question": "I failed CS104. If I pass it in summer semester, will I be eligible for the Semester Away Program?",
+      "expected_answer_type": "calculated",
+      "actual_answer_type": "calculated",
+      "answer_correct": true,
+      "citation_applicable": true,
+      "citation_correct": true,
+      "abstention_correct": true,
+      "tool_applicable": true,
+      "tool_correct": true,
+      "retrieval_applicable": true,
+      "retrieval_hit": true,
+      "latency_ms": 87,
+      "llm_calls": 2,
+      "tokens": 300,
+      "trace_id": "a9c42db4494e",
+      "answer_preview": "Under the simulated what-if scenario, the outcome is: ELIGIBLE.",
+      "citations": [
+        {
+          "doc_id": "DTU-BTECH-ORD-2025",
+          "title": "Ordinance, Regulations & Scheme of Teaching & Examinations - B. Tech. Program 2025 (Ordinance 1-B)",
+          "section": "Annexure-III Clauses 1 and 8, Printed p.24 (PDF p.30)",
+          "page": 30,
+          "version": "2025",
+          "effective_from": "2025-07-30"
+        },
+        {
+          "doc_id": "DTU-BTECH-ORD-2025",
+          "title": "Ordinance, Regulations & Scheme of Teaching & Examinations - B. Tech. Program 2025 (Ordinance 1-B)",
+          "section": "Annexure-I Program wise Eligibility, Printed p.21 (PDF p.27)",
+          "page": 27,
+          "version": "2025",
+          "effective_from": "2025-07-30"
+        }
+      ]
+    },
+    {
+      "id": "Q28",
+      "category": "multi_step_what_if",
+      "question": "What if I attend 4 more classes in CS104? Will I then be eligible for the End-Term Examination?",
+      "expected_answer_type": "calculated",
+      "actual_answer_type": "calculated",
+      "answer_correct": true,
+      "citation_applicable": true,
+      "citation_correct": true,
+      "abstention_correct": true,
+      "tool_applicable": true,
+      "tool_correct": true,
+      "retrieval_applicable": true,
+      "retrieval_hit": true,
+      "latency_ms": 92,
+      "llm_calls": 2,
+      "tokens": 300,
+      "trace_id": "cf4055be29ba",
+      "answer_preview": "Under the simulated what-if scenario, the outcome is: ELIGIBLE (projected attendance: 75.0%).",
+      "citations": [
+        {
+          "doc_id": "DTU-BTECH-ORD-2025",
+          "title": "Ordinance, Regulations & Scheme of Teaching & Examinations - B. Tech. Program 2025 (Ordinance 1-B)",
+          "section": "Clause R.1(B).22(ii), Printed p.19 (PDF p.25)",
+          "page": 25,
+          "version": "2025",
+          "effective_from": "2025-07-30"
+        }
+      ]
+    },
+    {
+      "id": "Q29",
+      "category": "multi_step_what_if",
+      "question": "I failed CS104. If I pass only CS104 in summer semester, will I be eligible for the Semester Away Program?",
+      "expected_answer_type": "calculated",
+      "actual_answer_type": "calculated",
+      "answer_correct": true,
+      "citation_applicable": true,
+      "citation_correct": true,
+      "abstention_correct": true,
+      "tool_applicable": true,
+      "tool_correct": true,
+      "retrieval_applicable": true,
+      "retrieval_hit": true,
+      "latency_ms": 107,
+      "llm_calls": 2,
+      "tokens": 300,
+      "trace_id": "e3b3b62f1a40",
+      "answer_preview": "Under the simulated what-if scenario, the outcome is: NOT_ELIGIBLE.",
+      "citations": [
+        {
+          "doc_id": "DTU-BTECH-ORD-2025",
+          "title": "Ordinance, Regulations & Scheme of Teaching & Examinations - B. Tech. Program 2025 (Ordinance 1-B)",
+          "section": "Annexure-III Clauses 1 and 8, Printed p.24 (PDF p.30)",
+          "page": 30,
+          "version": "2025",
+          "effective_from": "2025-07-30"
+        },
+        {
+          "doc_id": "DTU-BTECH-ORD-2025",
+          "title": "Ordinance, Regulations & Scheme of Teaching & Examinations - B. Tech. Program 2025 (Ordinance 1-B)",
+          "section": "Annexure-I Program wise Eligibility, Printed p.21 (PDF p.27)",
+          "page": 27,
+          "version": "2025",
+          "effective_from": "2025-07-30"
+        }
+      ]
+    },
+    {
+      "id": "Q30",
+      "category": "clarification",
+      "question": "What is my attendance in Data?",
+      "expected_answer_type": "clarification_needed",
+      "actual_answer_type": "clarification_needed",
+      "answer_correct": true,
+      "citation_applicable": false,
+      "citation_correct": null,
+      "abstention_correct": true,
+      "tool_applicable": true,
+      "tool_correct": true,
+      "retrieval_applicable": false,
+      "retrieval_hit": null,
+      "latency_ms": 6,
+      "llm_calls": 1,
+      "tokens": 100,
+      "trace_id": "5512c6ccc0ab",
+      "answer_preview": "Your request matches multiple courses: CS104 (Data Structures), CS210 (Database Management Systems). Please specify which course you mean.",
+      "citations": []
+    }
+  ]
+}

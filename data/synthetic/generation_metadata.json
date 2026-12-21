@@ -1,0 +1,16 @@
+{
+  "generated_at": "2026-12-21T11:18:45.177424+00:00",
+  "model": "llama3.1:8b",
+  "ollama_base_url": "http://localhost:11434",
+  "temperature": 0.1,
+  "seed": 42,
+  "total_llm_calls": 7,
+  "total_tokens": 8753,
+  "errors_caught_and_retried": [],
+  "row_counts": {
+    "students": 32,
+    "courses": 10,
+    "attendance": 35,
+    "results": 35
+  }
+}
